@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T07:19:35.843Z",
+  "repo": {
+    "connectorId": 55,
+    "repoSlug": "lw-shoyeb/Shoyeb-Team-Repo",
+    "baseBranch": "stream-branch"
+  },
+  "team": {
+    "assetId": 7252,
+    "displayId": "TM-1",
+    "name": "Shoyeb Team"
+  },
+  "tree": [
+    {
+      "assetId": 36690,
+      "displayId": "FD-14",
+      "name": "Leapwork-ado-sbx",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 36691,
+          "displayId": "FD-15",
+          "name": "15157 - Sh Test Plan 1",
+          "kind": "folder",
+          "children": [
+            {
+              "assetId": 36692,
+              "displayId": "FD-16",
+              "name": "15159 - Sh Test Suite 1",
+              "kind": "folder",
+              "children": [
+                {
+                  "assetId": 36693,
+                  "displayId": "TC-23",
+                  "name": "15166 - 1 Create Vendor",
+                  "kind": "test-case",
+                  "repoPath": "Leapwork-ado-sbx/15157 - Sh Test Plan 1/15159 - Sh Test Suite 1/TC-23-15166-1-Create-Vendor.spec.ts"
+                },
+                {
+                  "assetId": 36694,
+                  "displayId": "TC-24",
+                  "name": "15167 - 2 Create PO",
+                  "kind": "test-case",
+                  "repoPath": "Leapwork-ado-sbx/15157 - Sh Test Plan 1/15159 - Sh Test Suite 1/TC-24-15167-2-Create-PO.spec.ts"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetId": 18955,
+      "displayId": "FD-9",
+      "name": "World Atlas in Word",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 18958,
+          "displayId": "FD-10",
+          "name": "Countries Navigation Access",
+          "kind": "folder",
+          "children": [
+            {
+              "assetId": 18959,
+              "displayId": "TC-12",
+              "name": "Verify Afghanistan is displayed as the first country on All Countries page",
+              "kind": "test-case",
+              "repoPath": "World Atlas in Word/Countries Navigation Access/TC-12-Verify-Afghanistan-is-displayed-as-the-first-country-on-All-Countries-page.spec.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetId": 18971,
+      "displayId": "FD-13",
+      "name": "World Atlas manually",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 18972,
+          "displayId": "TC-22",
+          "name": "New test case",
+          "kind": "test-case",
+          "repoPath": "World Atlas manually/TC-22-New-test-case.spec.ts"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "assetId": 36693,
+      "assetKind": "test-case",
+      "displayId": "TC-23",
+      "name": "15166 - 1 Create Vendor",
+      "repoPath": "Leapwork-ado-sbx/15157 - Sh Test Plan 1/15159 - Sh Test Suite 1/TC-23-15166-1-Create-Vendor.spec.ts",
+      "parentAssetId": 36692
+    },
+    {
+      "assetId": 36694,
+      "assetKind": "test-case",
+      "displayId": "TC-24",
+      "name": "15167 - 2 Create PO",
+      "repoPath": "Leapwork-ado-sbx/15157 - Sh Test Plan 1/15159 - Sh Test Suite 1/TC-24-15167-2-Create-PO.spec.ts",
+      "parentAssetId": 36692
+    },
+    {
+      "assetId": 18959,
+      "assetKind": "test-case",
+      "displayId": "TC-12",
+      "name": "Verify Afghanistan is displayed as the first country on All Countries page",
+      "repoPath": "World Atlas in Word/Countries Navigation Access/TC-12-Verify-Afghanistan-is-displayed-as-the-first-country-on-All-Countries-page.spec.ts",
+      "parentAssetId": 18958
+    },
+    {
+      "assetId": 18972,
+      "assetKind": "test-case",
+      "displayId": "TC-22",
+      "name": "New test case",
+      "repoPath": "World Atlas manually/TC-22-New-test-case.spec.ts",
+      "parentAssetId": 18971
+    }
+  ]
+}
