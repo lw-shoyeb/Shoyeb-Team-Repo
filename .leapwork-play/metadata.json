@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T07:19:35.843Z",
+  "generatedAt": "2026-12-15T07:19:52.043Z",
   "repo": {
     "connectorId": 55,
     "repoSlug": "lw-shoyeb/Shoyeb-Team-Repo",
@@ -12,6 +12,44 @@
     "name": "Shoyeb Team"
   },
   "tree": [
+    {
+      "assetId": 16510,
+      "displayId": "FD-2",
+      "name": "Amazon from Txt",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 16514,
+          "displayId": "FD-4",
+          "name": "Access Accessories & Peripherals",
+          "kind": "folder",
+          "children": [
+            {
+              "assetId": 16515,
+              "displayId": "TC-2",
+              "name": "Amazon Webcam",
+              "kind": "test-case",
+              "repoPath": "Amazon from Txt/Access Accessories & Peripherals/TC-2-Amazon-Webcam.spec.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetId": 16511,
+      "displayId": "FD-3",
+      "name": "DemoBlaze recorded",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 7254,
+          "displayId": "TC-1",
+          "name": "New test case",
+          "kind": "test-case",
+          "repoPath": "DemoBlaze recorded/TC-1-New-test-case.spec.ts"
+        }
+      ]
+    },
     {
       "assetId": 36690,
       "displayId": "FD-14",
@@ -90,6 +128,22 @@
     }
   ],
   "files": [
+    {
+      "assetId": 16515,
+      "assetKind": "test-case",
+      "displayId": "TC-2",
+      "name": "Amazon Webcam",
+      "repoPath": "Amazon from Txt/Access Accessories & Peripherals/TC-2-Amazon-Webcam.spec.ts",
+      "parentAssetId": 16514
+    },
+    {
+      "assetId": 7254,
+      "assetKind": "test-case",
+      "displayId": "TC-1",
+      "name": "New test case",
+      "repoPath": "DemoBlaze recorded/TC-1-New-test-case.spec.ts",
+      "parentAssetId": 16511
+    },
     {
       "assetId": 36693,
       "assetKind": "test-case",
